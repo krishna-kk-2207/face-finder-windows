@@ -1,0 +1,11 @@
+Public test pictures for Face Finder's automatic tests. All are official NASA portraits,
+in the public domain (works of the US government), taken from Wikimedia Commons (960 px copies).
+
+a1.jpg  person A, the photo searched with
+        https://commons.wikimedia.org/wiki/File:Sunita_Williams_in_2018.jpg   (NASA, 31 July 2018)
+a2.jpg  person A, a different, older photo
+        https://commons.wikimedia.org/wiki/File:Sunita_Williams.jpg           (NASA, 2004)
+b1.jpg  person B, someone else
+        https://commons.wikimedia.org/wiki/File:Victor_J._Glover_in_2018.jpg  (NASA, 31 July 2018)
+
+reference.json is made from these on Windows by:  python build_assets/check_engine.py --save

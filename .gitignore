@@ -1,0 +1,15 @@
+# made by builds, never stored
+.venv/
+.venv-*/
+build/
+dist/
+__pycache__/
+*.pyc
+*.zip
+*.dmg
+# the original download of the describe model (600 MB): models/ already holds the converted copy
+build_assets/clip_download/
+# the model files: in the Mac repository, and in the ready Windows download
+/models/
+# local test, not shared
+build_assets/selftest.py

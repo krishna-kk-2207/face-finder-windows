@@ -1,0 +1,52 @@
+FACE FINDER - find a person in your photos and videos
+======================================================
+
+START IT
+  1. Unzip this folder anywhere, for example in Documents. Keep everything inside it together.
+  2. Open the folder and double-click "Face Finder.exe".
+     The first time, Windows may say "Windows protected your PC".
+     Click "More info", then "Run anyway". (Windows asks because the app is not signed
+     with a paid certificate.)
+  3. In the app, click "Put on my desktop" (bottom left). From then on, start it from
+     the desktop icon or the Start menu.
+
+USE IT
+  1. Go to "Disks & scanning" and press Scan. Plug in any hard disk or pen drive and scan
+     it too. A big photo collection takes hours the first time. You can keep using the
+     laptop, pause, or stop: next time it carries on from where it stopped.
+  2. Go to "Find a person". Drag in a photo of the person, paste it (Ctrl + V) or choose it.
+     In a group photo, click their face.
+  3. Every photo and video of them appears. Click one to see it big. Videos jump to the
+     moment the person appears.
+  4. Press the tick on right results and the cross on wrong ones (for example a brother
+     who looks alike). It learns from both.
+  5. Add 2 or 3 photos of the same person (as a child, today, with glasses) to find more.
+  6. To narrow the results down, type what the photo looks like in "Describe the photo",
+     for example "in a room", "black clothes", "kurta", "at the beach", "on a stage".
+     The closest matches come first. Clothes ("black suit", "white shirt") are judged on
+     the person you searched for, not on the people around them; places and things
+     ("outdoors", "with a cake") are judged on the whole photo. "Who's in it" picks photos
+     where the person is on their own, with other people, or in a group.
+
+NEW PHOTOS
+  Each time Face Finder opens, it quietly checks the disks and folders you scanned before
+  (when they are plugged in) and adds new photos. You can turn this off on the
+  "Disks & scanning" page.
+
+WHAT IT NEEDS
+  - A 64-bit Windows 10 or Windows 11 laptop or computer.
+  - Google Chrome or Microsoft Edge (Edge comes with Windows).
+  - It is quickest on laptops with Intel graphics. On others it uses the processor,
+    which is slower but finds the same people.
+
+PRIVATE AND SAFE
+  - Everything happens on this computer, with no internet needed. No photo, face, name
+    or description is sent anywhere.
+  - It never changes your photos. "Copy" only makes copies. Only "Tidy up" can remove photos:
+    the copies you mark go to the Recycle Bin, and one photo of each group always stays.
+  - What it has learned is kept in:  %LOCALAPPDATA%\FaceFinder
+    Delete that folder to remove everything it learned.
+
+LICENCE
+  The face models it uses (InsightFace) may be used for non-commercial research
+  purposes only. The "describe the photo" model is OpenAI CLIP (MIT licence).
