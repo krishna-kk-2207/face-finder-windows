@@ -2,7 +2,7 @@
 
 # Face Finder for Windows
 
-**This is the Windows version.** Using a Mac? Go to [Face Finder for Mac](https://github.com/krishna-kk-2207/face-finder-mac).
+**This is the Windows version.** It does not run on a Mac. A Mac version is being worked on and is not public yet.
 
 Face Finder finds a person in all the photos and videos on your computer, hard disks and pen drives.
 Everything happens on your own computer. No photo is sent anywhere.
